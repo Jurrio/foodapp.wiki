@@ -17,8 +17,8 @@ git clone https://github.com/Jurrio/foodapp.git
 Next, open the command line (Win+R and type _cmd_) and type next commands:
 ```
 D:
-cd Project\foodapp_ 
-mvn package_
+cd Project\foodapp
+mvn package
 copy target\candylife-0.0.1-SNAPSHOT.war D:\Apache\Tomcat7\webapps
 ```
 
