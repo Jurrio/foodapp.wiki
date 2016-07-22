@@ -11,10 +11,10 @@ _cd D:_ \\
 _cd Project_ \\ 
 _git clone https://github.com/Jurrio/foodapp.git_ \\
 Next, open the command line (Win+R and type _cmd_) and type next commands: \\ 
-> _D:_ \\ 
-> _cd Project\foodapp_ \\ 
-> _mvn package_ \\ 
-> _copy target\candylife-0.0.1-SNAPSHOT.war D:\Apache\Tomcat7\webapps_ \\ 
+_D:_ \\ 
+_cd Project\foodapp_ \\ 
+_mvn package_ \\ 
+_copy target\candylife-0.0.1-SNAPSHOT.war D:\Apache\Tomcat7\webapps_ \\ 
 If you have message Access Denied in this step - run command line by administrator. \\ 
 If either of path have a spice symbols - you must take the entire path in quotation marks. For example, if you have Tomcat in C:\Program Files\Apache Tomcat 7.0\ you should use this command as \\ 
 _copy target\candylife-0.0.1-SNAPSHOT.war "C:\Program Files\Apache Tomcat 7.0\"_ \\ 
