@@ -5,12 +5,12 @@ If you want to deploy project on your computer you have the following next compo
 - Apache Tomcat 7;
 - Git;
 
-For example, you will be clone project in D:/Project/foodapp/, and Tomcat server located on D:/Apache/Tomcat7. You will have other paths to folders, so enter the correct path. \\ 
-First, clone project from git. For this open the git and type next commands: \\ 
-_cd D:_ \\ 
-_cd Project_ \\ 
-_git clone https://github.com/Jurrio/foodapp.git_ \\
-Next, open the command line (Win+R and type _cmd_) and type next commands: \\ 
+For example, you will be clone project in D:/Project/foodapp/, and Tomcat server located on D:/Apache/Tomcat7. You will have other paths to folders, so enter the correct path.\\
+First, clone project from git. For this open the git and type next commands:\\
+_cd D:_\\
+_cd Project_\\
+_git clone https://github.com/Jurrio/foodapp.git_\\
+Next, open the command line (Win+R and type _cmd_) and type next commands:\\
 _D:_ \\ 
 _cd Project\foodapp_ \\ 
 _mvn package_ \\ 
