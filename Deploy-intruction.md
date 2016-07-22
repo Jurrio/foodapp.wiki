@@ -22,7 +22,7 @@ copy target\candylife-0.0.1-SNAPSHOT.war D:\Apache\Tomcat7\webapps
 
 If you have message Access Denied in this step - run command line by administrator.
 
-If either of path have a spice symbols - you must take the entire path in quotation marks. For example, if you have Tomcat in C:\Program Files\Apache Tomcat 7.0\ you should use this command:
+If one of path have a space symbols - you must take the entire path in quotation marks. For example, if you have Tomcat in C:\Program Files\Apache Tomcat 7.0\ you should use this command:
 ```
 copy target\candylife-0.0.1-SNAPSHOT.war "C:\Program Files\Apache Tomcat 7.0\"
 ```
