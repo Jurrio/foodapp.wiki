@@ -2,10 +2,10 @@ This manual is for users of windows XP, Windows 7, Windows 8.1, Windows 10, Wind
 
 If you want to deploy project on your computer you have the following next components must be installed:
 
-- Java (1.7 version or higher);
-- Apache Maven;
-- Apache Tomcat 7;
-- Git;
+- Java 1.7 version or higher. If you do not have Java - download now on https://java.com/ru/download/;
+- Apache Maven. Link to download - https://maven.apache.org/download.cgi;
+- Apache Tomcat 7. Link to download - https://tomcat.apache.org/download-70.cgi;
+- Git. Link to download - https://git-scm.com/downloads;
 
 For example, you will be clone project in D:/Project/foodapp/, and Tomcat server located on D:/Apache/Tomcat7. You will have other paths to folders, so enter the correct path.
 First, clone project from git. For this open the git and type next commands:
