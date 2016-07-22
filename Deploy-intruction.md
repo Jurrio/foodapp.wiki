@@ -1,4 +1,4 @@
-This manual is for users of windows 7 and above. If you execute the command shown here in other operating systems, we do not accept any liability.
+This manual is for users of windows XP, Windows 7, Windows 8.1, Windows 10, Windows Server 2008 and Windows Server 2012. If you execute the command shown here in other operating systems, we do not accept any liability.
 
 If you want to deploy project on your computer you have the following next components must be installed:
 
