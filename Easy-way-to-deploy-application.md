@@ -63,7 +63,7 @@ cd Project\foodapp
 ```
 If you linux or mac user you know what to do. =) 
 
-Okay! Next step is deploy this project. We will do it with a single command. Input to command line:
+Okay! Next step is deploy this project. We will do it with a single command. Input in command line:
 ```
 mvn tomcat7:deploy
 ```
@@ -71,9 +71,9 @@ Bingo! After open your browser and go to next page:
 
 http://localhost:8080/candylife-0.0.1-SNAPSHOT/
 
-If you changes anything or download new version app. Input to command line:
+If you changed anything or downloaded new version app. Repeat step three and input in command line:
 
 ```
-mvn tomcat7:deploy
+mvn tomcat7:redeploy
 ```
 Good luck! And if something is not working as it should be - connect with me. Thank you!
