@@ -54,16 +54,16 @@ Inside this tag you will add next lines:
 </server>
 ```
 
-After it save this file. You have configured tomcat and maven. Congratulations! It was the most difficult.
+After it save this file. You have configured tomcat and maven. Congratulations! It was the most difficult task.
 
-**Step three**. Open the command line if you windows user (press Win+R, put 'cmd' and press Enter) and move to folder where you cloned project. For example, you will be clone project in D:/Project/foodapp/. You should put next commands:
+**Step three**. Open the command line if you windows user (press Win+R, input 'cmd' and press Enter) and move to folder where you cloned project. For example, you will be clone project in D:/Project/foodapp/. You should input next commands:
 ```
 D:
 cd Project\foodapp
 ```
 If you linux or mac user you know what to do. =) 
 
-Okay! Next step is deploy this project. We will do it with a single command. Put in command line:
+Okay! Next step is deploy this project. We will do it with a single command. Input to command line:
 ```
 mvn tomcat7:deploy
 ```
@@ -71,7 +71,7 @@ Bingo! After open your browser and go to next page:
 
 http://localhost:8080/candylife-0.0.1-SNAPSHOT/
 
-If you changes anything or download new version app. Put in command line:
+If you changes anything or download new version app. Input to command line:
 
 ```
 mvn tomcat7:deploy
