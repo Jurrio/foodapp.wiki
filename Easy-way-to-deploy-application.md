@@ -7,7 +7,7 @@ If you want to deploy project on your computer you have the following next compo
 
 We used tomcat7-maven-plugin for fast deploy on server. If you would prefer go a long way - please follow the instruction on this page - https://github.com/Jurrio/foodapp/wiki/Deploy-intruction
 
-**Step zero.** You will have other paths to folders, so enter the correct path. First, clone project from git. For this open the git and type next commands:
+**Step zero.** You will have other paths to folders, so enter the correct path. First, clone project from git. For this open the Git and type next commands:
 ```
 cd D:
 cd Project
@@ -16,7 +16,7 @@ git clone https://github.com/Jurrio/foodapp.git
 
 So, now you should make change in two files. If you know what I mean and already configured tomcat-users and maven's settings - you go to step three. The rest follow me.
 
-**Step one.** In the directory where you installed Tomcat you have file _conf/tomcat-users.xml_. Open this file in your favorite text editor. (I recommend notepad++ :+1: ) In this file you can find next tag:
+**Step one.** In the directory where you installed Tomcat you have file _conf/tomcat-users.xml_. Open this file in your favorite text editor. (I recommend Notepad++ :+1: ) In this file you can find next tag:
 ```
 <tomcat-users>
 <!--
