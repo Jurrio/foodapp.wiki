@@ -56,7 +56,7 @@ Inside this tag you will add next lines:
 
 After it save this file. You have configured tomcat and maven. Congratulations! It was the most difficult task.
 
-Step one and step two you are doing once. Don't repeat this steps again!
+Step one and step two you are doing once. Don't repeat these steps again!
 
 **Step three**. Open the command line if you windows user (press Win+R, input 'cmd' and press Enter) and move to folder where you cloned project. For example, you will be clone project in D:/Project/foodapp/. You should input next commands:
 ```
