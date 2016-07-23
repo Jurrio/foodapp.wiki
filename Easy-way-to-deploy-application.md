@@ -7,7 +7,7 @@ If you want to deploy project on your computer you have the following next compo
 
 We used tomcat7-maven-plugin for fast deploy on server. If you would prefer go a long way - please follow the instruction on this page - https://github.com/Jurrio/foodapp/wiki/Deploy-intruction
 
-**Step zero.** You will have other paths to folders, so enter the correct path. First, clone project from git. For this open the Git and type next commands:
+**Step zero.** For example, you will be clone project in D:/Project/foodapp/. You will have other paths to folders, so enter the correct path. First, clone project from git. For this open the Git and type next commands:
 ```
 cd D:
 cd Project
