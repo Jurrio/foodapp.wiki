@@ -1,4 +1,4 @@
-If you want to deploy project on your computer you should have the following next components must be installed:
+If you want to deploy project on your computer you should have installed the following next components:
 
 - Java 1.7 version or higher. If you do not have Java - download now on https://java.com/ru/download/;
 - Apache Maven. Link to download - https://maven.apache.org/download.
