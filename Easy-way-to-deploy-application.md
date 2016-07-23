@@ -27,7 +27,7 @@ bla-bla-bla
 </tomcat-users>
 ```
 
-Inside this tag next lines:
+Inside this tag you will add next lines:
 ```
 <role rolename="manager-script"/>
 <user username="maven" password="maven" roles="manager-script"/>
@@ -45,7 +45,7 @@ bla-bla-bla
 ...
 </servers>
 ```
-Inside this tag next lines:
+Inside this tag you will add next lines:
 ```
 <server>
   <id>local-tomcat-7</id>
