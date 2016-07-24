@@ -5,7 +5,6 @@ If you want to deploy project on your computer you should have installed the fol
 - Apache Tomcat 7. Link to download - https://tomcat.apache.org/download-70.
 - Git (be a plus). Link to download - https://git-scm.com/downloads;
 
-We used tomcat7-maven-plugin for fast deploy on server.
 **Step zero.** For example, you will be clone project in D:/Project/foodapp/ (You will have other paths to folders, so enter the correct path). First, clone project from git. For this open the Git and type next commands:
 ```
 cd D:
