@@ -17,6 +17,8 @@ So, now you should configured maven and tomcat to tomcat-maven-plugin. If you ha
 **Step one.** In the directory where you installed Tomcat you have file _conf/tomcat-users.xml_. Open this file in your text editor. In this file you can find next tag:
 ```
 <tomcat-users>
+...
+</tomcat-users>
 ```
 
 Inside this tag you will add next lines:
@@ -30,6 +32,8 @@ After it save this file and go to next step.
 **Step two.** In the directory where you installed maven you have file _conf/settings.xml_. Open this file in text editor. In this file you can find next tag:
 ```
 <servers>
+...
+</servers>
 ```
 Inside this tag you will add next lines:
 ```
